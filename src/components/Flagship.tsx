@@ -17,7 +17,7 @@ const BARS = [
 export default function Flagship() {
   return (
     <section id="flagship" className="pt-16 scroll-mt-24 border-t border-white/5">
-      <span className="font-mono text-xs text-[#89AACC] tracking-[0.2em] block mb-3">02 // Top project</span>
+      <span className="font-mono text-xs text-[#89AACC] tracking-[0.2em] block mb-3">03 // Top project</span>
       <div className="flagship-frame rounded-[2rem] p-px">
         <div className="relative rounded-[2rem] bg-[#08080b]/95 p-6 sm:p-10 lg:p-14 overflow-hidden">
           <div className="absolute -top-32 -right-24 w-96 h-96 rounded-full bg-violet-500/20 blur-[120px] pointer-events-none" />
