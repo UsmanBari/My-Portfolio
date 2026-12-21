@@ -205,6 +205,44 @@ export default function App() {
 
 
 
+              <section id="experience" className="pt-16 scroll-mt-24 border-t border-white/5">
+                <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+                  <div className="lg:col-span-5 lg:sticky lg:top-28 space-y-6">
+                    <div>
+                      <span className="font-mono text-xs text-[#89AACC] tracking-[0.2em] block mb-3">02 // Experience</span>
+                      <h2 className="text-4xl md:text-6xl font-display italic text-white leading-tight">
+                        <TextScramble text="Where I've" /> <TextScramble text="worked" delay={150} />
+                      </h2>
+                      <div className="w-16 h-[2px] glow-line mt-4 rounded-full" />
+                    </div>
+                    <div className="glow-card p-6 rounded-3xl flex gap-4 items-start">
+                      <Award className="w-6 h-6 text-white shrink-0 mt-0.5" />
+                      <div>
+                        <h3 className="text-sm text-white font-medium mb-2">Certificates</h3>
+                        <ul className="text-sm text-zinc-400 font-light space-y-1.5">
+                          {CERTS.map((c) => <li key={c}>{c}</li>)}
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                  <div className="lg:col-span-7 text-left">
+                    {EXPERIENCE.map((e, i) => (
+                      <motion.div key={e.role} initial={{ opacity: 0, x: 30 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true, margin: "-60px" }} transition={{ duration: 0.6 }} className="relative pl-8 pb-10 border-l border-dashed border-white/15 group">
+                        <span className={`absolute left-0 -translate-x-1/2 top-1.5 w-3.5 h-3.5 rounded-full border ${i === 0 ? "bg-white border-white shadow-[0_0_18px_rgba(137,170,204,0.9)]" : "bg-black border-[#89AACC] group-hover:bg-[#89AACC]"} transition-all`} />
+                        <div className="flex flex-col sm:flex-row justify-between items-start gap-2 mb-2">
+                          <div>
+                            <h3 className="text-xl font-bold tracking-tight text-white">{e.role}</h3>
+                            <span className="text-sm text-[#89AACC]">{e.org}</span>
+                          </div>
+                          <span className="px-3 py-1 bg-white/5 rounded-full text-xs font-mono text-zinc-300 border border-white/5 whitespace-nowrap">{e.dates}</span>
+                        </div>
+                        <p className="text-sm text-zinc-400 font-light leading-relaxed">{e.text}</p>
+                      </motion.div>
+                    ))}
+                  </div>
+                </div>
+              </section>
+
               <Flagship />
 
               {/* ================= SECTION 4: SELECTED WORKS (ALTERNATING CHRONO TIMELINE) ================= */}
@@ -220,7 +258,7 @@ export default function App() {
                 >
                   <div>
                     <span className="font-mono text-xs text-brand-green tracking-[0.3em] uppercase block mb-3">
-                      03 // Projects
+                      04 // Projects
                     </span>
                     <h2 className="text-4xl md:text-6xl font-display italic text-white">
                       <TextScramble text="Selected" /> <TextScramble text="work" delay={150} />
@@ -401,7 +439,7 @@ export default function App() {
                 >
                   <div className="max-w-xl">
                     <span className="font-mono text-xs text-[#89AACC] tracking-[0.3em] uppercase block mb-3">
-                      04 // Skills
+                      05 // Skills
                     </span>
                     <h2 className="text-4xl md:text-6xl font-display italic text-white tracking-tight">
                       <TextScramble text="What I" /> <TextScramble text="work with" delay={150} />
@@ -413,44 +451,6 @@ export default function App() {
 
                   <CosmicSkills />
                 </motion.div>
-              </section>
-
-              <section id="experience" className="pt-16 scroll-mt-24 border-t border-white/5">
-                <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
-                  <div className="lg:col-span-5 lg:sticky lg:top-28 space-y-6">
-                    <div>
-                      <span className="font-mono text-xs text-[#89AACC] tracking-[0.2em] block mb-3">05 // Experience</span>
-                      <h2 className="text-4xl md:text-6xl font-display italic text-white leading-tight">
-                        <TextScramble text="Where I've" /> <TextScramble text="worked" delay={150} />
-                      </h2>
-                      <div className="w-16 h-[2px] glow-line mt-4 rounded-full" />
-                    </div>
-                    <div className="glow-card p-6 rounded-3xl flex gap-4 items-start">
-                      <Award className="w-6 h-6 text-white shrink-0 mt-0.5" />
-                      <div>
-                        <h3 className="text-sm text-white font-medium mb-2">Certificates</h3>
-                        <ul className="text-sm text-zinc-400 font-light space-y-1.5">
-                          {CERTS.map((c) => <li key={c}>{c}</li>)}
-                        </ul>
-                      </div>
-                    </div>
-                  </div>
-                  <div className="lg:col-span-7 text-left">
-                    {EXPERIENCE.map((e, i) => (
-                      <motion.div key={e.role} initial={{ opacity: 0, x: 30 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true, margin: "-60px" }} transition={{ duration: 0.6 }} className="relative pl-8 pb-10 border-l border-dashed border-white/15 group">
-                        <span className={`absolute left-0 -translate-x-1/2 top-1.5 w-3.5 h-3.5 rounded-full border ${i === 0 ? "bg-white border-white shadow-[0_0_18px_rgba(137,170,204,0.9)]" : "bg-black border-[#89AACC] group-hover:bg-[#89AACC]"} transition-all`} />
-                        <div className="flex flex-col sm:flex-row justify-between items-start gap-2 mb-2">
-                          <div>
-                            <h3 className="text-xl font-bold tracking-tight text-white">{e.role}</h3>
-                            <span className="text-sm text-[#89AACC]">{e.org}</span>
-                          </div>
-                          <span className="px-3 py-1 bg-white/5 rounded-full text-xs font-mono text-zinc-300 border border-white/5 whitespace-nowrap">{e.dates}</span>
-                        </div>
-                        <p className="text-sm text-zinc-400 font-light leading-relaxed">{e.text}</p>
-                      </motion.div>
-                    ))}
-                  </div>
-                </div>
               </section>
 
               {/* ================= SECTION 7: CONTACT DIRECT MAIL SYSTEM ================= */}
