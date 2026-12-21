@@ -183,6 +183,7 @@ export function HeroSection() {
           <div className="flex items-center gap-1 sm:gap-2">
             {[
                             { label: "About", href: "#about-us" },
+              { label: "Experience", href: "#experience" },
               { label: "Work", href: "#flagship" },
               { label: "Skills", href: "#service" },
             ].map((link) => (
@@ -198,7 +199,7 @@ export function HeroSection() {
           </div>
 
           {/* Resume link */}
-          <Magnetic>
+          <div className="hidden sm:block"><Magnetic>
             <a
               href={resumePdf}
               target="_blank"
@@ -208,7 +209,7 @@ export function HeroSection() {
             >
               <TextScramble text="Resume" />
             </a>
-          </Magnetic>
+          </Magnetic></div>
 
           {/* Divider */}
           <div className="w-px h-5 bg-white/10 mx-3 hidden sm:block" />
@@ -388,7 +389,7 @@ export function HeroSection() {
                 {/* Grid Overlay */}
                 <div className="absolute inset-0 halftone-grid opacity-30 z-10 pointer-events-none" />
                 {/* Deep dramatic shadow block */}
-                <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-transparent to-black/30 z-10" />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/45 via-transparent to-transparent z-10" />
 
                 {/* Cyber overlay color mask */}
                 <div className="absolute inset-0 bg-brand-green/5 mix-blend-color z-10 pointer-events-none group-hover:bg-transparent transition-all duration-500" />
@@ -398,7 +399,7 @@ export function HeroSection() {
                   src={usmanPic} 
                   alt="Portrait of Usman Bari"
                   referrerPolicy="no-referrer"
-                  className="w-full h-full object-cover filter saturate-[0.8] contrast-[1.05] group-hover:scale-105 transition-transform duration-[1.5s]"
+                  className="w-full h-full object-cover filter  group-hover:scale-105 transition-transform duration-[1.5s]"
                 />
               </div>
 
