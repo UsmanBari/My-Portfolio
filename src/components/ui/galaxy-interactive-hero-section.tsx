@@ -201,10 +201,7 @@ export function HeroSection() {
           {/* Resume link */}
           <div className="hidden sm:block"><Magnetic>
             <a
-              href={resumePdf}
-              target="_blank"
-              rel="noopener noreferrer"
-              download="Usman_Bari_CV.pdf"
+              href="#resume"
               className="text-[11px] font-sans font-medium tracking-wide rounded-full px-2 sm:px-3 py-1.5 text-white/70 hover:text-white hover:bg-white/5 transition-all duration-200"
             >
               <TextScramble text="Resume" />
