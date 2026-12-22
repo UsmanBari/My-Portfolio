@@ -453,6 +453,32 @@ export default function App() {
                 </motion.div>
               </section>
 
+              <section id="resume" className="pt-16 scroll-mt-24 border-t border-white/5">
+                <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                  <div className="lg:col-span-5 space-y-6">
+                    <div>
+                      <span className="font-mono text-xs text-[#89AACC] tracking-[0.2em] block mb-3">06 // Resume</span>
+                      <h2 className="text-4xl md:text-6xl font-display italic text-white leading-tight">
+                        <TextScramble text="All of it" /> <TextScramble text="on one page" delay={150} />
+                      </h2>
+                      <div className="w-16 h-[2px] glow-line mt-4 rounded-full" />
+                    </div>
+                    <p className="text-base text-zinc-300 font-light leading-relaxed">
+                      My experience, projects, results and skills, ready to read or forward to your team.
+                    </p>
+                    <div className="flex flex-wrap gap-3">
+                      <a href="/Usman_Bari_CV.pdf" download="Usman_Bari_CV.pdf" className="inline-flex items-center gap-1.5 px-6 py-3 bg-white text-black rounded-full text-sm font-medium hover:shadow-[0_0_40px_rgba(137,170,204,0.5)] transition-shadow">Download PDF</a>
+                      <a href="/Usman_Bari_CV.pdf" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 px-6 py-3 rounded-full text-sm text-white border border-white/20 hover:bg-white hover:text-black transition-colors">Open in browser <ArrowUpRight className="w-4 h-4" /></a>
+                    </div>
+                  </div>
+                  <a href="/Usman_Bari_CV.pdf" target="_blank" rel="noopener noreferrer" className="lg:col-span-7 block group">
+                    <div className="glow-card rounded-3xl p-3 sm:p-5 max-w-xl lg:ml-auto">
+                      <img src="/resume.jpg" alt="First page of Usman Bari's resume" loading="lazy" width={1000} height={1414} className="w-full h-auto rounded-xl group-hover:scale-[1.01] transition-transform duration-500" />
+                    </div>
+                  </a>
+                </div>
+              </section>
+
               {/* ================= SECTION 7: CONTACT DIRECT MAIL SYSTEM ================= */}
               <section id="contact" className="pt-8 scroll-mt-24">
                 <motion.div
@@ -471,7 +497,7 @@ export default function App() {
                     <div className="lg:col-span-5 flex flex-col justify-between space-y-8 text-left">
                       <div className="space-y-4">
                         <span className="font-mono text-xs text-brand-green tracking-[0.3em] uppercase block">
-                          06 // Contact
+                          07 // Contact
                         </span>
                         <h2 className="text-4xl md:text-5xl font-display italic text-white leading-tight">
                           <TextScramble text="Let's build" /> <TextScramble text="something" delay={150} />
